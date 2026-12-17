@@ -13,3 +13,6 @@ Menggunakan CLI untuk operasi berkas dan navigasi.
 ## Perintah yang Dipelajari
 pwd, ls, cd, mkdir, touch, cat, cp, mv, find
 EOF
+ 
+## catatan pengerjaan Clone
+## Catatan Pengerjaan Clone
